@@ -2,4 +2,6 @@
 
 Dúvidas, por favor, mandar por email ou facebook. Entregas de trabalhos e exercícios serão aceitas unicamente por email.
 
-**Prof. Enric Llagostera** > [Email](mailto:enricllagostera@gmail.com) > [Facebook](http://www.facebook.com/enricllagostera)
+**Prof. Enric Llagostera** 
+- [Email](mailto:enricllagostera@gmail.com) 
+- [Facebook](http://www.facebook.com/enricllagostera)
