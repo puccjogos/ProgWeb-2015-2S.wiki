@@ -1,4 +1,4 @@
-##### Contato
+##### Entregas? Dúvidas?
 
 Dúvidas, por favor, mandar por email ou facebook. Entregas de trabalhos e exercícios serão aceitas unicamente por email.
 
