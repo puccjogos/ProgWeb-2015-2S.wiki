@@ -1,6 +1,6 @@
 ##### Entregas? Dúvidas?
 
-Dúvidas, por favor, mandar por email ou facebook. Entregas de trabalhos e exercícios serão aceitas unicamente por email.
+Por favor, entre em contato por email ou facebook. Entregas de trabalhos e exercícios serão aceitas unicamente por *email*.
 
 **Prof. Enric Llagostera** 
 - [Email](mailto:enricllagostera@gmail.com) 
