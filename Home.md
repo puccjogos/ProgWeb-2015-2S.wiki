@@ -2,6 +2,4 @@ Aqui você encontra os conteúdos teóricos e referências da disciplina de **Pr
 
 ### Aulas
 
-### [[Ferramentas]]
-
-### [[Referências]]
+#### 05/08 - [[A01 Introdução a jogos web]]
