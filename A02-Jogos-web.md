@@ -1,4 +1,4 @@
-Aula ministrada no dia *13/08*.
+Aula ministrada no dia 13/08/2015.
 
 ---
 
