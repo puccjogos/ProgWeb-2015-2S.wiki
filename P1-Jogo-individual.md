@@ -9,7 +9,7 @@ Esse projeto correponde a 40% da nota da disciplina. A entrega deve ser feita po
 - **24/09** Oficina de jogo individual.
 - **01/10** Entrega e apresentação dos jogos.
 
-### Exemplos de jogos-base
+#### Exemplos de jogos-base
 
 + [Breakout](http://pt.wikipedia.org/wiki/Breakout_(jogo_eletr%C3%B4nico))
 + [Enduro](http://en.wikipedia.org/wiki/Enduro_(video_game))
