@@ -5,7 +5,7 @@ Esse projeto correponde a 40% da nota da disciplina. A entrega deve ser feita po
 #### Cronograma
 
 - **10/09** Ideia e brainstorming.
-- **17/09** Entrega de [Simple GDD](http://pixelatto.com/simple-gdd/) / 1P-GDD.
+- **17/09** Entrega de [Simple GDD](http://pixelatto.com/simple-gdd/) / [1P-GDD](http://stonetronix.com/gdc-2010/).
 - **24/09** Oficina de jogo individual.
 - **01/10** Entrega e apresentação dos jogos.
 
