@@ -16,22 +16,22 @@ A própria biblioteca também agrupa uma série de funcionalidade de input dentr
 
 #### Teclado
 
-+ Exemplo: [usando teclas direcionais](http://examples.phaser.io/_site/view_full.html?d=input&f=cursor+key+movement.js&t=cursor%20key%20movement)
-+ Exemplo: [teclas com funções](http://examples.phaser.io/_site/view_full.html?d=input&f=keyboard+hotkeys.js&t=keyboard%20hotkeys)
-+ Exxemplo: [bloquear eventos-padrão do browser](http://examples.phaser.io/_site/view_full.html?d=input&f=override%20default%20controls.js&t=override%20default%20controls&phaser_version=v2.1.2&)
++ Exemplo: [usando teclas direcionais](http://phaser.io/examples/v2/input/cursor-key-movement)
++ Exemplo: [teclas com funções](http://phaser.io/examples/v2/input/keyboard-hotkeys)
++ Exemplo: [bloquear eventos-padrão do browser](http://phaser.io/examples/v2/input/override-default-controls)
 
 #### Mouse e toque
 
 Phaser usa o conceito de *pointer* tanto para o mouse quanto para interfaces de toque. A classe Pointer guarda uma série de informações relativas à posição, velocidade, id e estado dos eventos de toque e mouse.
 
-+ Exemplo: [eventos de mouse/toque](http://examples.phaser.io/_site/view_full.html?d=input&f=button+open+popup.js&t=button%20open%20popup)
-+ Exemplo: [toque fora do jogo](http://examples.phaser.io/_site/view_full.html?d=input&f=out+of+game.js&t=out%20of%20game)
-+ Exemplo: [multi-toque](http://examples.phaser.io/_site/view_full.html?d=input&f=multi+touch.js&t=multi%20touch).
-+ Exemplo: [joystick por toque](http://examples.phaser.io/_site/view_full.html?d=input&f=touch+joystick.js&t=touch%20joystick)
++ Exemplo: [eventos de mouse/toque](http://examples.phaser.io/_site/view_full.html?d=input&f=button%20open%20popup.js&t=button%20open%20popup&phaser_version=v2.4.3&)
++ Exemplo: [toque fora do jogo](http://examples.phaser.io/_site/view_full.html?d=input&f=out%20of%20game.js&t=out%20of%20game&phaser_version=v2.4.3&)
++ Exemplo: [multi-toque](http://examples.phaser.io/_site/view_full.html?d=input&f=multi%20touch.js&t=multi%20touch&phaser_version=v2.4.3&).
++ Exemplo: [joystick por toque](http://examples.phaser.io/_site/view_full.html?d=input&f=touch%20joystick.js&t=touch%20joystick&phaser_version=v2.4.3&)
 
 #### Gamepad
 
 O Phaser tem suporte a gamepads, como de XBox 360 ou qualquer outro conectado ao dispositivo PC. No entanto, este suporte ainda é experimental e instável.
 
-+ Exemplo: [tela de teste de gamepad](http://examples.phaser.io/_site/view_full.html?d=input&f=gamepad+debug.js&t=gamepad%20debug)
-+ Exemplo: [múltiplos gamepads](http://examples.phaser.io/_site/view_full.html?d=input&f=gamepad%20multiple%20pads.js&t=gamepad%20multiple%20pads&phaser_version=v2.1.2&)
++ Exemplo: [tela de teste de gamepad](http://examples.phaser.io/_site/view_full.html?d=input&f=gamepad%20debug.js&t=gamepad%20debug&phaser_version=v2.4.3&)
++ Exemplo: [múltiplos gamepads](http://examples.phaser.io/_site/view_full.html?d=input&f=gamepad%20multiple%20pads.js&t=gamepad%20multiple%20pads&phaser_version=v2.4.3&)
