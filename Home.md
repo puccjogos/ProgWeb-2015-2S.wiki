@@ -2,8 +2,9 @@ Aqui você encontra os conteúdos teóricos e referências da disciplina de *Pro
 
 ## Aulas
 
-### 24/09 - [[A06 Introdução ao Phaser]]
+### 01/10 - [[A08 Inputs multiplataforma]]
 
+##### 24/09 - [[A06 Introdução ao Phaser]]
 ##### 10/09 - [[A05 Projeto individual]]
 ##### 03/09 - [[A04 p5.play e jogos básicos]]
 ##### 13, 20 e 27/08 - [[A02 Jogos web]] e [[A03 Tecnologias da web]]
