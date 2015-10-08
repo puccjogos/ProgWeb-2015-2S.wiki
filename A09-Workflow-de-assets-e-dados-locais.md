@@ -36,6 +36,8 @@ game.load.audio('boden', ['assets/audio/bodenstaendig_2000_in_rock_4bit.mp3', 'a
 
 [Exemplo: Som](http://examples.phaser.io/_site/view_full.html?d=loader&f=load+audio.js&t=load%20audio)
 
+Uma outra possibilidade interessante relacionada a importação de sons dentro de um jogo HTML5 é o conceito de *audiosprites*, ou seja, um único arquivo contendo vários sons diferentes. Esses trechos diferentes são anotados em um arquivo externo ou configurados diretamente. Com esse audiosprite, é possível tocar vários sons ao mesmo tempo em um grande número de browsers, o que é uma limitação atual em dispositivos móveis.
+
 #### Atlas
 
 Atlas são uma forma de juntar vários sprites e imagens em uma única imagem que tem um arquivo auxiliar informando o nome e coordenadas de cada um dos sprites que a compõem. O objetivo com isso é economizar carregamento e memória, o que pode ser essencial quando o jogo for lançado. Os custos de servidor e a performance em dispositivos móveis são bastante beneficiados pelo uso de atlas. Algumas ferramentas que podem gerar atlas: [ShoeBox](http://renderhjs.net/shoebox/) e [TexturePacker](https://www.codeandweb.com/texturepacker).
