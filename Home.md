@@ -12,4 +12,5 @@ Aqui você encontra os conteúdos teóricos e referências da disciplina de *Pro
 
 ## Exercícios e projetos
 
-### [[P1 Jogo individual]]
+### [[P2 Jogo coletivo]]
+#### [[P1 Jogo individual]]
