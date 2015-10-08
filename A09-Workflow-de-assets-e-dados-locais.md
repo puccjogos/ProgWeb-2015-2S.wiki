@@ -6,6 +6,8 @@ Todo asset carregado durante o `preload` passa pela classe [`Phaser.Loader`](htt
 
 Quando os arquivos são carregados (durante o `preload`), o Phaser dispara uma série de eventos que podemos usar para dar feedback ou criar funções em momentos específicos. Pode ser interessante para avisar os jogadores de carregamentos intermediários. [Veja o exemplo](http://examples.phaser.io/_site/view_full.html?d=loader&f=load+events.js&t=load%20events).
 
+Outros exemplos interessantes estão disponíveis [aqui](http://phaser.io/examples/v2/category/loader).
+
 #### Imagens
 
 ```javascript
