@@ -2,8 +2,7 @@ Aqui você encontra os conteúdos teóricos e referências da disciplina de *Pro
 
 ## Aulas
 
-### 08/10 [[A09 Workflow de assets e dados locais]]
-
+##### 08/10 [[A09 Workflow de assets e dados locais]]
 ##### 01/10 - [[A08 Inputs multiplataforma]]
 ##### 24/09 - [[A06 Introdução ao Phaser]]
 ##### 10/09 - [[A05 Projeto individual]]
