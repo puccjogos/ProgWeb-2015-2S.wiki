@@ -49,7 +49,7 @@ console.log('Server running at http://localhost:3000/')
 
 ## Exercício
 
-Para ter um primeiro contato com o ambiente do Node.js, vamos criar um aplicativo de chat em tempo real, com salas. Vamos utilizar alguns módulos externos (**socket.io** e **express**). Neste projeto vamos conhecer mais sobre como:
+Para ter um primeiro contato com o ambiente do Node.js, vamos criar um aplicativo de chat em tempo real. Vamos utilizar alguns módulos externos (**socket.io** e **express**). Neste projeto vamos conhecer mais sobre como:
 
 1. Como importar módulos externos através do *NPM*
 1. Enviar arquivos estáticos para o cliente (CSS, JS, HTML)
