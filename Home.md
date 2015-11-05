@@ -2,7 +2,9 @@ Aqui você encontra os conteúdos teóricos e referências da disciplina de *Pro
 
 ## Aulas
 
-### 22/10 - [[A10 Introdução a Node.js]]
+### 05/11 - A12 Jogo multiplayer em tempo real
+##### 29/10 - A11 Jogo multiplayer por turno
+##### 22/10 - [[A10 Introdução a Node.js]]
 ##### 08/10 [[A09 Workflow de assets e dados locais]]
 ##### 01/10 - [[A08 Inputs multiplataforma]]
 ##### 24/09 - [[A06 Introdução ao Phaser]]
