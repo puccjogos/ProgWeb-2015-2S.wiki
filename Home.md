@@ -2,7 +2,8 @@ Aqui você encontra os conteúdos teóricos e referências da disciplina de *Pro
 
 ## Aulas
 
-### 05/11 - A12 Jogo multiplayer em tempo real
+### 12/11 - [[A13 Persistência e REST]]
+##### 05/11 - A12 Jogo multiplayer em tempo real
 ##### 29/10 - A11 Jogo multiplayer por turno
 ##### 22/10 - [[A10 Introdução a Node.js]]
 ##### 08/10 [[A09 Workflow de assets e dados locais]]
