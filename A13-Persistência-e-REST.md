@@ -4,7 +4,7 @@ Nesta aula, vamos conhecer como criar persistência em nossos jogos de forma sim
 
 A primeira alternativa que vamos ver para a persistência de dados no servidor é o uso de arquivos JSON. É uma forma bastante básica, mas que pode ser a base para alternativas mais elaboradas posteriores, como o uso de bancos de dados **NoSQL**, como o [MongoDB](https://www.mongodb.org/).
 
-Para ler e escrever arquivos, vamos usar o módulo `fs` do Node.
+Para ler e escrever arquivos, vamos usar o módulo `fs` do Node. Primeiro, vamos escrevê-los como arquivos de texto e depois, como JSON diretamente. O exemplo abaixo escreve o texto do arquivo diretamente.
 
 ```javascript
 var fs = require("fs")
