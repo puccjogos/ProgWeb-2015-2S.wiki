@@ -40,8 +40,10 @@ APIs (*interfaces para programação de aplicações*) do tipo REST são um tipo
 + Cada pedido é independente de outros e não exige que o servidor guarde dados entre pedidos (estado)
 + Interface padrão: comandos **GET** (buscar), **POST** (escrever), **PUT** (sobre-escrever), **DELETE** (apagar)
 + Uso de resultados e informações em formatos hipermídia / hipertexo: HMTL, XML, JSON
-+ Sintaxxe universal, através do uso de endereços URI (*Universal Resource Identifier*)
++ Sintaxe universal, através do uso de endereços URI (*Universal Resource Identifier*)
 
 A arquitetura de API que segue esses princípios é bastante utilizada para serviços web, ou seja, como forma de acessar e escrever informações no banco de dados de serviços hospedados em servidores remotos e públicos. Assim, serviços web podem agregar valor ao permitir que outros serviços secundários integrem-se à sua rede. Por exemplo, jogos que se conectam ao Facebook para acessar os amigos de um usuário e realizar cross-promotion.
 
 Para ter mais controle em relação a quem acessa as informações de seus banco de dados, é comum que provedores de serviços exijam que todo acesso à seus serviços sejam autenticados, ou seja, estejam associados a uma chave ou autorização em seu banco.
+
+Como exemplo de implementação, vamos usar as ferramentas de routing do ExpressJS em Node (para o lado do backend) e as ferramentas de request da biblioteca jQuery(para o lado frontend).
