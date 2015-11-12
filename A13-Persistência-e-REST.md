@@ -46,4 +46,4 @@ A arquitetura de API que segue esses princípios é bastante utilizada para serv
 
 Para ter mais controle em relação a quem acessa as informações de seus banco de dados, é comum que provedores de serviços exijam que todo acesso à seus serviços sejam autenticados, ou seja, estejam associados a uma chave ou autorização em seu banco.
 
-Como exemplo de implementação, vamos usar as ferramentas de routing do ExpressJS em Node (para o lado do backend) e as ferramentas de request da biblioteca jQuery(para o lado frontend).
+Como exemplo de implementação, vamos usar as ferramentas de routing do ExpressJS em Node (para o lado do backend) e as ferramentas de request da biblioteca jQuery (para o lado frontend).
