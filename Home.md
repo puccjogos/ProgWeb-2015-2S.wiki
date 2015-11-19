@@ -2,7 +2,8 @@ Aqui você encontra os conteúdos teóricos e referências da disciplina de *Pro
 
 ## Aulas
 
-### 12/11 - [[A13 Persistência e REST]]
+### 19/11 - A14 Deploy e conexão com Facebook
+##### 12/11 - [[A13 Persistência e REST]]
 ##### 05/11 - A12 Jogo multiplayer em tempo real
 ##### 29/10 - A11 Jogo multiplayer por turno
 ##### 22/10 - [[A10 Introdução a Node.js]]
