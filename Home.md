@@ -1,5 +1,7 @@
 Aqui você encontra os conteúdos teóricos e referências da disciplina de *Programação de jogos para web*.
 
+## [[Avaliação]]
+
 ## Aulas
 
 ### 19/11 - A14 Deploy e conexão com Facebook
